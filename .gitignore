@@ -1,0 +1,28 @@
+# Données du projet (trop volumineuses pour Git)
+data/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environnements virtuels Python
+venv/
+env/
+.venv/
+
+# Fichiers Python compilés
+__pycache__/
+*.pyc
+*.pyo
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers temporaires macOS (au cas où tu re-dézippes un jour)
+__MACOSX/
+
+# VS Code
+.vscode/
+
+# Fichiers de logs éventuels
+*.log
